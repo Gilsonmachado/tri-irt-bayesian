@@ -2,7 +2,7 @@
 
 **Gilson Machado Monteiro**  
 Especialização em Estatística Aplicada à Ciência de Dados — PUC Minas | 2025  
-[github.com/gilsonmm6/tri-irt-bayesian](https://github.com/gilsonmm6)
+[github.com/Gilsonmachado/tri-irt-bayesian](https://github.com/Gilsonmachado/tri-irt-bayesian)
 
 ---
 
@@ -136,4 +136,4 @@ O principal achado — bom ajuste local com desalinhamento global — é um resu
 
 ---
 
-*Código e dados disponíveis em: [github.com/gilsonmm6/tri-irt-bayesian](https://github.com/gilsonmm6)*
+*Código e dados disponíveis em: [github.com/Gilsonmachado/tri-irt-bayesian](https://github.com/Gilsonmachado/tri-irt-bayesian)*

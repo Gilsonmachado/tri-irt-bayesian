@@ -111,12 +111,12 @@ Não requer dataset externo — os dados são gerados/carregados no próprio not
 
 ## 🔗 Projetos relacionados
 
-- [Inferência Bayesiana Aplicada — A/B Testing](https://github.com/gilsonmm6/bayesian-ab-marketing)
-- [Aprendizado por Reforço — DPI/MARL](https://github.com/gilsonmm6/iterated-prisoners-dilemma-marl)
-- [Análise de Fairness — COMPAS](https://github.com/gilsonmm6/compas-fairness-analysis)
+- [Inferência Bayesiana Aplicada — A/B Testing](https://github.com/Gilsonmachado/bayesian-ab-marketing)
+- [Aprendizado por Reforço — DPI/MARL](https://github.com/Gilsonmachado/iterated-prisoners-dilemma-marl)
+- [Análise de Fairness — COMPAS](https://github.com/Gilsonmachado/compas-fairness-analysis)
 
 ## 👤 Autor
 
 **Gilson Machado Monteiro**  
 Data Analyst & BI Analyst | Especialização em Estatística Aplicada (PUC Minas)  
-[LinkedIn](https://linkedin.com/in/gilsonmachadomonteiro) · [GitHub](https://github.com/gilsonmm6)
+[LinkedIn](https://linkedin.com/in/gilsonmachadomonteiro) · [GitHub](https://github.com/Gilsonmachado)
